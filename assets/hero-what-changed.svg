@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="'Instrument Sans',Arial,sans-serif" text-anchor="middle">
+<g fill="#1B2668" stroke="#6F82FF" stroke-width="2">
+<rect x="24" y="26" width="190" height="86" rx="16"/>
+<rect x="24" y="148" width="190" height="86" rx="16"/>
+<rect x="330" y="52" width="286" height="156" rx="16" stroke="#FBB034"/>
+</g>
+<path d="M214 69C270 69 270 112 326 112M214 191C270 191 270 148 326 148" fill="none" stroke="#AFC0FF" stroke-width="2.5" stroke-linecap="round"/>
+<g fill="#F5F1E6" font-weight="700" font-size="19">
+<text x="119" y="64">Cold Task One</text><text x="119" y="186">Cold Task Two</text><text x="473" y="100">What changed?</text><text x="473" y="164">What stayed?</text>
+</g>
+<g fill="#AFC0FF" font-size="15"><text x="119" y="90">a new arena</text><text x="119" y="212">another new arena</text></g>
+<path d="M360 128h226" stroke="#3A468F" stroke-width="1.5"/>
+</svg>

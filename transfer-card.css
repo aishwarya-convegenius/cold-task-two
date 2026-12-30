@@ -1,0 +1,59 @@
+/* The card itself: same look in the lesson and on the card-only page. Light when printed. */
+.saa-vo{display:none !important}
+.tc{font-family:'Instrument Sans',Arial,sans-serif;text-align:left;border:1.5px solid rgba(143,160,255,.5);border-radius:16px;padding:14px;background:rgba(255,255,255,.05);color:#F6F4EF;display:flex;flex-direction:column;gap:12px}
+.tc-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;border-bottom:1px solid rgba(143,160,255,.35);padding-bottom:8px}
+.tc-brand{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#AFC0FF}
+.tc-title{font-size:20px;font-weight:700}
+.tc .tc-zt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#AFC0FF;margin:0 0 6px}
+.tc ol,.tc ul{margin:0;padding:0;list-style:none}
+.tc .tc-steps{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tc .tc-step{border:1px solid rgba(143,160,255,.35);border-radius:12px;padding:10px;background:rgba(91,118,255,.12)}
+.tc .tc-step.done{border-color:#4FE0A8;background:rgba(79,224,168,.12)}
+.tc .tc-name{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:15px;color:#F6F4EF}
+.tc .tc-name input{width:18px;height:18px;accent-color:#4FE0A8;flex:none}
+.tc .tc-q li{font-size:13.5px;line-height:1.35;margin:0 0 5px;color:#D9DEF5}
+.tc .tc-say{display:flex;flex-wrap:wrap;gap:6px}
+.tc .tc-say li{font-size:13.5px;border:1px solid rgba(143,160,255,.4);border-radius:999px;padding:5px 11px;color:#F6F4EF}
+.tc .tc-check{font-size:14px;margin:0 0 8px;color:#D9DEF5}
+.tc .tc-stop{border:1.5px solid #FF8A8A;border-radius:12px;padding:10px;background:rgba(255,138,138,.1)}
+.tc .tc-stop b{display:block;font-size:14px;color:#FFB4B4;margin-bottom:6px}
+.tc .tc-stop li{font-size:13.5px;margin:0 0 4px;padding-left:14px;position:relative;color:#F6F4EF}
+.tc .tc-stop li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:#FF8A8A}
+.tc .tc-stop p{margin:6px 0 0;font-size:14px;font-weight:700;color:#F6F4EF}
+.tc .tc-foot{margin:0;font-size:12.5px;color:#AEB6D4;border-top:1px dashed rgba(143,160,255,.35);padding-top:8px}
+.tc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tc-actions a{text-decoration:none;display:inline-block}
+@media (max-width:520px){.tc .tc-steps{grid-template-columns:1fr}}
+
+/* printed card: light, one page, nothing but the card */
+#tc-print{display:none}
+@media print{
+  html,body{background:#fff !important;color:#0E1B5C !important;height:auto !important;overflow:visible !important}
+  body > *:not(#tc-print){display:none !important}
+  #tc-print{display:block !important}
+  #tc-print .tc{font-size:var(--tc-size,9pt);background:#fff !important;color:#0E1B5C !important;border:1.5pt solid #3D5AFE;border-radius:4mm;padding:4mm;gap:2.5mm;page-break-inside:avoid;break-inside:avoid}
+  #tc-print .tc-head{border-bottom:1pt solid #3D5AFE;padding-bottom:1.5mm}
+  #tc-print .tc-brand,#tc-print .tc-zt{color:#3D5AFE !important;font-size:.82em;margin-bottom:1mm}
+  #tc-print .tc-title{font-size:1.7em;color:#0E1B5C}
+  #tc-print .tc-steps{grid-template-columns:1fr 1fr;gap:2mm}
+  #tc-print .tc-step{background:#F6F8FF !important;border:.75pt solid #9aa6d6;border-radius:2mm;padding:2mm;break-inside:avoid}
+  #tc-print .tc-name{font-size:1.15em;color:#0E1B5C !important;margin-bottom:1mm}
+  #tc-print .tc-name input{-webkit-appearance:none;appearance:none;width:3.5mm;height:3.5mm;border:1pt solid #0E1B5C;border-radius:.6mm}
+  #tc-print .tc-q li,#tc-print .tc-say li,#tc-print .tc-check,#tc-print .tc-stop li,#tc-print .tc-stop p,#tc-print .tc-stop b{font-size:1em;color:#0E1B5C !important;margin-bottom:.8mm}
+  #tc-print .tc-say{gap:1.5mm}
+  #tc-print .tc-say li{border:.75pt solid #9aa6d6;padding:.6mm 2.5mm;margin:0}
+  #tc-print .tc-check{margin:0 0 2mm}
+  #tc-print .tc-stop{background:#fff !important;border:1.5pt solid #B00020;padding:2mm}
+  #tc-print .tc-stop b{color:#B00020 !important}
+  #tc-print .tc-stop li::before{background:#B00020;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #tc-print .tc-foot{color:#3A456E;font-size:.85em;border-top:.75pt dashed #9aa6d6;padding-top:1mm}
+}
+
+/* the card slide is taller than a laptop screen: let the slide scroll and keep the buttons in view */
+@media screen{
+  .app .page.tc-scroll{overflow-y:auto !important;justify-content:flex-start !important;min-height:0}
+  .page.tc-scroll .saa-inner{flex:none;margin:auto 0}
+  .page.tc-scroll .saa-lead{align-self:start;position:sticky;top:0}
+  .page.tc-scroll .tc-actions{position:sticky;bottom:0;padding:8px 0;background:#141F55;border-radius:12px;justify-content:center}
+}
+@media screen and (max-width:760px){.page.tc-scroll .saa-lead{position:static}}

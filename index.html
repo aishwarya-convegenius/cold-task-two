@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="schema" content="AAI-E-MC2-S03-LAB02">
+<meta name="mapped-pc" content="PC 4.1 to 4.5">
+<title>Cold Task Two and What Changed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="saa-upgrade.css">
+<link rel="stylesheet" href="saa-kit.css">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="saa-header">
+    <div class="saa-brand">
+      <img src="assets/logo-mark.webp" alt="">
+      <span>SWIFT&nbsp;AI&nbsp;ACADEMY</span>
+    </div>
+  </div>
+
+  <main class="reading-card saa-card">
+
+  <!-- 1 · Cover -->
+  <section class="page page-intro active">
+    <header>
+      <div class="saa-eyebrow">Practical Lab Task &middot; 45 min &middot; Practical</div>
+      <h1>Cold Task Two and What Changed</h1>
+      <p class="subtitle">One more task you have not seen. Then compare your two tasks.</p>
+      <span class="schema">AAI-E-MC2-S03-LAB02 &middot; PC 4.1 to 4.5</span>
+    </header>
+    <figure class="ga5-hero mc2-hero"><img src="assets/hero-what-changed.svg" alt="Cold Task One and Cold Task Two lead to two questions: what changed, and what stayed."></figure>
+  </section>
+
+  <!-- 2 · Rules -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Setup &middot; 5 min</div>
+    <h2>Again, you work alone.</h2>
+    <p>Your facilitator watches. They do not help with the task.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap each card to read the rules.</p>
+    <ol class="mc2-time" aria-label="Time plan, 45 minutes in total">
+      <li><b>5</b><span>Setup</span></li>
+      <li><b>20</b><span>Your attempt</span></li>
+      <li><b>7</b><span>Checking</span></li>
+      <li><b>5</b><span>Evidence</span></li>
+      <li><b>8</b><span>Compare</span></li>
+    </ol>
+    <div class="saa-kit mc2-tall" data-kit="reveal" data-required>
+      <div class="saa-cards">
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/level-1.svg" alt="" aria-hidden="true">You may</span><span class="saa-back">Use the sources given, your Transfer Card, one approved AI tool, paper and a calculator.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/level-3.svg" alt="" aria-hidden="true">You may not</span><span class="saa-back">Ask anyone how to do it, search other sources, or type real names or numbers into AI.</span></button>
+        <button class="saa-card" type="button"><span class="saa-front"><img class="ga5-ic" src="assets/icons/level-2.svg" alt="" aria-hidden="true">If something breaks</span><span class="saa-back">Tell your facilitator. They may help with the device, not with the task.</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Load Cold Task One, open the task -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Setup &middot; Your task</div>
+    <h2>Bring your first task.</h2>
+    <p>Your file stays on this device. Nothing is sent.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Choose your Cold Task One file. Then open your new task.</p>
+    <div class="mc2-fields">
+      <label for="ct-file">My Cold Task One file (.txt)</label>
+      <input type="file" id="ct-file" class="ct-file" accept=".txt,text/plain">
+      <details id="ct-pastebox"><summary class="ct-or">I copied it as text instead</summary>
+        <textarea id="ct-paste" class="nb-in" rows="4" aria-label="Paste your Cold Task One text"></textarea>
+        <div class="nb-tools"><button type="button" class="saa-btn-secondary" id="ct-usepaste">Use this text</button></div>
+      </details>
+      <details id="ct-manualbox"><summary class="ct-or">I do not have the file</summary>
+        <span class="mc2-gl">I practised in</span>
+        <div class="mc2-seg" id="ct-arena" role="group" aria-label="I practised in">
+          <button type="button" class="mc2-pill" data-arena="Work or trade">Work or trade</button>
+          <button type="button" class="mc2-pill" data-arena="Study">Study</button>
+          <button type="button" class="mc2-pill" data-arena="Life administration">Life administration</button>
+        </div>
+        <span class="mc2-gl">My Cold Task One was</span>
+        <div class="mc2-seg" id="ct-first" role="group" aria-label="My Cold Task One was">
+          <button type="button" class="mc2-pill" data-first="W">CT1-W &middot; Paper order</button>
+          <button type="button" class="mc2-pill" data-first="S">CT1-S &middot; Display Day</button>
+          <button type="button" class="mc2-pill" data-first="L">CT1-L &middot; Table fan</button>
+        </div>
+      </details>
+      <p class="mc2-hint" id="ct-loadmsg" aria-live="polite"></p>
+      <label for="ct-code">Learner code (not your name)</label>
+      <input type="text" id="ct-code" class="mc2-t" data-k="code" maxlength="12" autocomplete="off" placeholder="Example: L07">
+      <div class="nb-tools"><button type="button" class="saa-btn-primary" id="ct-open">Open my task</button></div>
+      <p class="mc2-hint" id="ct-openmsg" aria-live="polite"></p>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="open" data-msg="Load your first task, type your code and open the new task." aria-live="polite"></p>
+  </section>
+
+  <!-- 4 · Task and sources -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Your attempt</div>
+    <h2>Read your task and sources.</h2>
+    <p>Everything you need is here.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Read it all. You can open it again on any slide.</p>
+    <div class="lab-tools" data-tools="noopen"></div>
+    <div id="ct-task"></div>
+  </section>
+
+  <!-- 5 · Notes -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Your attempt</div>
+    <h2>Your notes.</h2>
+    <p>Write these before you use AI.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Write how you will do this task.</p>
+    <div class="lab-tools" data-tools></div>
+    <div class="mc2-fields">
+      <label for="ct-notes">My notes and plan</label>
+      <textarea id="ct-notes" class="mc2-t ct-lockable" data-k="notes" rows="7"></textarea>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="notes" data-msg="Write your notes first." aria-live="polite"></p>
+  </section>
+
+  <!-- 6 · AI use -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Your attempt</div>
+    <h2>Your AI use.</h2>
+    <p>Paste what you typed and what came back. Do not edit the answer here.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Record every time you asked the AI.</p>
+    <div class="lab-tools" data-tools></div>
+    <div id="ct-rounds"></div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="ai" data-msg="Record what you typed and what came back." aria-live="polite"></p>
+  </section>
+
+  <!-- 7 · Checks -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Checking &middot; 7 min</div>
+    <h2>Your checks.</h2>
+    <p>An assessor must be able to follow each one.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Record what you checked.</p>
+    <div class="lab-tools" data-tools></div>
+    <div id="ct-checks"></div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="checks" data-msg="Fill all three boxes in at least one row." aria-live="polite"></p>
+  </section>
+
+  <!-- 8 · Final output -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Evidence</div>
+    <h2>Your final output.</h2>
+    <p>Write what you would hand over.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Write the finished work in the box.</p>
+    <div class="lab-tools" data-tools></div>
+    <div class="mc2-fields">
+      <label for="ct-final">My final output</label>
+      <textarea id="ct-final" class="mc2-t ct-lockable" data-k="final" rows="9"></textarea>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="final" data-msg="Write your final output." aria-live="polite"></p>
+  </section>
+
+  <!-- 9 · Decision -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Evidence</div>
+    <h2>Your decision.</h2>
+    <p>Decide about your final output.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Tap one decision and give your reasons.</p>
+    <div class="lab-tools" data-tools></div>
+    <div class="mc2-fields">
+      <span class="mc2-gl">My decision</span>
+      <div class="mc2-seg" id="ct-dec" role="group" aria-label="My decision">
+        <button type="button" class="mc2-pill" data-dec="Fit">Fit</button>
+        <button type="button" class="mc2-pill" data-dec="Fit after changes">Fit after changes</button>
+        <button type="button" class="mc2-pill" data-dec="Not fit">Not fit</button>
+      </div>
+      <label for="ct-why">My reasons, and what happens next</label>
+      <textarea id="ct-why" class="mc2-t ct-lockable" data-k="why" rows="4"></textarea>
+    </div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="decision" data-msg="Tap a decision and write your reasons." aria-live="polite"></p>
+  </section>
+
+  <!-- 10 · Submit -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Submit</div>
+    <h2>Submit Cold Task Two.</h2>
+    <p>After you submit, you cannot change this task.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Check the list. Then submit.</p>
+    <ul class="mc2-ev" id="ct-subev"></ul>
+    <div class="nb-tools"><button type="button" class="saa-btn-primary" id="ct-submit">Submit my task</button></div>
+    <p class="mc2-hint" id="ct-submsg" aria-live="polite"></p>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="submit" data-msg="Submit your task to go on." aria-live="polite"></p>
+  </section>
+
+  <!-- 11 · Compare -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Compare &middot; 8 min</div>
+    <h2>What changed? What stayed?</h2>
+    <p>Look at both tasks. Then think about how you worked.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> For each part, tap Same or Changed. Say what and why.</p>
+    <div id="ct-compare" class="ct-compare"></div>
+    <p class="ga-gate saa-k-why" data-saa-locked data-gate="compare" data-msg="Mark all five parts, write a line for each and fill the last box." aria-live="polite"></p>
+  </section>
+
+  <!-- 12 · Evidence -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Evidence</div>
+    <h2>Download your evidence.</h2>
+    <p>The file holds both tasks and your comparison. It does not say if they are right.</p>
+    <p class="do saa-do"><b class="saa-do-label">Your task.</b> Check the list. Download the file. Give it to your facilitator.</p>
+    <ul class="mc2-ev" id="ct-ev"></ul>
+    <div class="preview-actions mc2-actions">
+      <button type="button" class="saa-btn-primary" id="ct-download">Download my evidence</button>
+      <button type="button" class="btn-copy saa-btn-secondary" id="ct-copy">Copy as text</button>
+    </div>
+    <p class="mc2-fb saa-k-why" id="ct-ev-fb" aria-live="polite"></p>
+  </section>
+
+  <!-- 13 · Done -->
+  <section class="page lab-scroll" hidden>
+    <div class="saa-eyebrow">Lab task complete</div>
+    <h2>Hand in your file.</h2>
+    <p>Your assessor reads it and decides. This page gives no score.</p>
+    <div class="callout">
+      <p><strong>Your task:</strong> <span id="ct-done-task">-</span></p>
+    </div>
+    <div class="stop-rule">
+      <img class="ga5-stop-ic" src="assets/icons/level-3.svg" alt="" aria-hidden="true">
+      <div>
+        <span class="label">Sharing a device?</span>
+        <p>Download your file first. Then press Start over, so the next learner does not see your work.</p>
+      </div>
+    </div>
+    <div class="preview-actions">
+      <button type="button" class="btn-copy saa-btn-secondary" id="ct-download-2">Download again</button>
+    </div>
+  </section>
+  </main>
+
+  <!-- footer: Back · progress · Next -->
+  <footer class="deck-foot">
+    <button type="button" class="btn-back saa-btn-secondary" id="deck-back">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+      Back
+    </button>
+    <div class="deck-progress">
+      <div class="progress" id="deck-dots" aria-hidden="true"></div>
+      <span class="deck-count" id="deck-count" aria-live="polite">1 / 13</span>
+    </div>
+    <button type="button" class="btn-next saa-btn-primary" id="deck-next">
+      Next
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </button>
+    <button type="button" class="btn-restart saa-btn-secondary" id="deck-restart" hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
+      Start over
+    </button>
+  </footer>
+
+</div>
+
+<div class="lab-modal" id="ct-modal" role="dialog" aria-modal="true" aria-labelledby="ct-modal-h" hidden>
+  <div class="lab-sheet">
+    <div class="lab-sheet-head"><h2 id="ct-modal-h">Task and sources</h2><button type="button" class="saa-btn-secondary" id="ct-close">Close</button></div>
+    <div id="ct-modal-body"></div>
+  </div>
+</div>
+
+<script src="tasks.js"></script>
+<script src="script.js"></script>
+<script src="saa-upgrade.js"></script>
+<script src="saa-kit.js"></script>
+</body>
+</html>

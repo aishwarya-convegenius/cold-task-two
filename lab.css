@@ -1,0 +1,77 @@
+/* The Number Has to Be Right: additions to the shared deck styles */
+.saa-vo { display: none !important; }
+.mc2-hint { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.4; }
+.mc2-hint b { color: var(--blue-pale); font-weight: 700; }
+.mc2-hint:empty { display: none; }
+
+.nb-in { width: 100%; font: inherit; font-size: 15px; color: var(--text-2); background: var(--glass-2); border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; min-height: 42px; color-scheme: dark; }
+select.nb-in { appearance: auto; }
+.nb-in:focus { outline: 2px solid var(--blue-light); outline-offset: 1px; }
+.nb-in.ok { border-color: var(--ok-line); }
+.nb-in.no { border-color: var(--bad-line); }
+.nb-in[readonly], .nb-in:disabled { opacity: .7; }
+.nb-rows { display: grid; gap: 10px; }
+.nb-row { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; background: var(--glass-2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
+.nb-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 8px; }
+.nb-fields .wide { grid-column: 1 / -1; }
+.nb-f { display: grid; gap: 3px; font-size: 12px; font-weight: 700; color: #EDEFF7; min-width: 0; }
+.nb-st { margin: 0; font-size: 13px; font-weight: 700; min-height: 18px; }
+.nb-st.ok { color: var(--ok-pale); }
+.nb-st.no { color: #FFB3B3; }
+.nb-st.info { color: var(--blue-pale); }
+.nb-st:empty { display: none; }
+.nb-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+.nb-prompt { width: 100%; font: inherit; font-size: 13px; line-height: 1.45; color: var(--text-2); background: var(--glass-2); border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; resize: none; min-height: 110px; }
+.nb-lock { margin: 0 0 8px; font-size: 14px; font-weight: 600; color: var(--blue-pale); }
+.nb-tbl { display: grid; gap: 6px; margin: 0 0 12px; }
+.nb-tr { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)); gap: 8px; align-items: baseline; background: var(--glass-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; font-size: 14px; }
+.nb-tr b { color: var(--ivory); overflow-wrap: anywhere; }
+.nb-tr small { color: var(--muted); font-size: 12px; display: block; }
+.nb-tr.total { border-color: var(--blue-line); background: var(--blue-tint); }
+.nb-diff { background: var(--glass-2); border: 1px solid var(--warn-line, var(--line)); border-radius: 14px; padding: 10px 12px; display: grid; gap: 6px; margin-bottom: 10px; }
+.nb-diff h3 { margin: 0; font-size: 15px; color: var(--ivory); }
+@media (max-width: 480px) {
+  .nb-tr { grid-template-columns: 1fr 1fr; }
+  .nb-tr > :first-child { grid-column: 1 / -1; }
+}
+
+/* ---------- Cold Task One ---------- */
+/* long forms: on wider screens each slide scrolls by itself (phones are handled by the deck layer) */
+@media screen and (min-width:701px){
+  .app .page.lab-scroll{overflow-y:auto !important;justify-content:flex-start !important;min-height:0}
+  .page.lab-scroll .saa-inner{flex:none;margin:auto 0}
+  .page.lab-scroll .saa-lead{align-self:start;position:sticky;top:0}
+}
+.lab-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.lab-tools a{text-decoration:none;display:inline-flex;align-items:center}
+.ct-time{font-size:13px;font-weight:700;color:var(--blue-pale)}
+.ct-record,.ct-source,.ct-round{background:var(--glass-2);border:1px solid var(--line-2);border-radius:14px;padding:12px 14px;margin:0 0 10px;min-width:0}
+.ct-record{border-color:var(--blue-line);background:var(--blue-tint)}
+.ct-record h3,.ct-round h3{margin:4px 0 6px;font-size:16px;color:var(--ivory)}
+.ct-record p{margin:6px 0 0;font-size:15px;line-height:1.45}
+.ct-code{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-pale)}
+.ct-source h4{margin:0 0 4px;font-size:13px;letter-spacing:.04em;color:var(--blue-pale)}
+.ct-source ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.45}
+.ct-round{display:grid;gap:6px}
+.ct-round textarea{resize:vertical}
+.ct-tag{font-size:12px;font-weight:700;color:#FFD79A}
+#ct-arena .mc2-pill:disabled:not(.selected){opacity:.45}
+.lab-modal{position:fixed;inset:0;z-index:80;background:rgba(4,7,20,.82);display:flex;align-items:center;justify-content:center;padding:14px}
+.lab-modal[hidden]{display:none}
+.lab-sheet{width:min(760px,100%);max-height:100%;overflow-y:auto;background:#111A44;border:1px solid var(--line-2);border-radius:18px;padding:16px;color:var(--text-2)}
+.lab-sheet-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 10px;position:sticky;top:-16px;background:#111A44;padding:10px 0;z-index:1}
+.lab-sheet-head h2{margin:0;font-size:20px;color:var(--ivory)}
+.page.lab-scroll,.lab-sheet{color-scheme:dark;scrollbar-width:thin;scrollbar-color:rgba(175,192,255,.4) transparent}
+
+/* ---------- Cold Task Two: load the first task, compare the two ---------- */
+.ct-file{display:block;width:100%;font:inherit;font-size:14px;color:var(--text-2);background:var(--glass-2);border:1px dashed var(--blue-line);border-radius:12px;padding:12px}
+.ct-or{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.ct-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 8px}
+.ct-pair>div{background:var(--glass-2);border:1px solid var(--line-2);border-radius:12px;padding:8px 10px;min-width:0}
+.ct-pair b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-pale);margin-bottom:4px}
+.ct-pair pre{margin:0;font:inherit;font-size:13px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere;max-height:150px;overflow-y:auto}
+.ct-part{display:grid;gap:6px}
+.ct-part .mc2-seg{margin:0}
+.ct-compare details{margin:0 0 8px}
+.ct-compare summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--ivory);padding:6px 0}
+.nb-in[readonly]{cursor:default}
